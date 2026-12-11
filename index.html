@@ -356,8 +356,8 @@
             <span class="project-index">01</span>
             <span class="project-tag">JetBrains plugin</span>
             <h3>BranchFuse</h3>
-            <p>A plugin for JetBrains IDEs that runs Bitbucket Cloud Pipelines and GitHub Actions workflows for any branch, follows them live, and turns failures into clickable file:line links, all without leaving the editor.</p>
-            <details class="case-detail"><summary>Explore the engineering context</summary><div><h4>The need</h4><p>Starting a CI run for a branch, watching its logs, and tracing a failing test back to the code usually means switching between the IDE and a browser.</p><h4>What it does</h4><p>Detects the repository from the project's Git remotes, starts branch, custom, or <code>workflow_dispatch</code> runs with variables and inputs, streams step logs and test reports live, and links each failure straight to the right file and line. Runs can be stopped and revisited from history.</p><h4>Privacy by design</h4><p>BranchFuse has no server and no telemetry. Tokens live only in the IDE's password safe and are sent only to Bitbucket or GitHub.</p></div></details>
+            <p>A plugin for JetBrains IDEs that runs CI builds for any branch across eight services, from Bitbucket Pipelines and GitHub Actions to GitLab, Jenkins and TeamCity, follows them live, and turns failures into clickable file:line links, all without leaving the editor. Version 2.0 is out now.</p>
+            <details class="case-detail"><summary>Explore the engineering context</summary><div><h4>The need</h4><p>Starting a CI run for a branch, watching its logs, and tracing a failing test back to the code usually means switching between the IDE and a browser.</p><h4>What it does</h4><p>Detects the repository from the project's Git remotes, starts a branch's pipeline, workflow, or job with its variables, inputs, or parameters, streams step logs and test reports live, and links each failure straight to the right file and line. Runs can be stopped, rerun (or only their failed jobs retried), and revisited from history.</p><h4>New in 2.0</h4><p>Six more CI services: GitLab CI/CD (gitlab.com and self-managed), Azure Pipelines, CircleCI, Jenkins, TeamCity, and Travis CI. Plus team settings: commit a <code>.branchfuse.yml</code> and every teammate shares the same CI service, default pipeline, favourites, and variable presets, with secrets never read from or written to the file.</p><h4>Privacy by design</h4><p>BranchFuse has no server and no telemetry. Tokens live only in the IDE's password safe and are sent only to the CI service they belong to.</p></div></details>
             <dl>
               <div>
                 <dt>Impact</dt>
@@ -365,7 +365,7 @@
               </div>
               <div>
                 <dt>Works with</dt>
-                <dd>Bitbucket Pipelines, GitHub Actions, JetBrains IDEs 2025.1+</dd>
+                <dd>Bitbucket Pipelines, GitHub Actions, GitLab CI/CD, Azure Pipelines, CircleCI, Jenkins, TeamCity, Travis CI · JetBrains IDEs 2025.1+</dd>
               </div>
             </dl>
             <a class="button project-button" href="https://plugins.jetbrains.com/plugin/35854-branchfuse" target="_blank" rel="noreferrer">View on JetBrains Marketplace <span aria-hidden="true">↗</span></a>
